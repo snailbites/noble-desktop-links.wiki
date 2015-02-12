@@ -1,5 +1,9 @@
 Congrats on finishing Level 2! Here are some resources we touched upon in class that may help further you along in your career as a front end developer.
 
+## Reference
+* https://developer.mozilla.org/en-US/docs/Web/CSS
+* http://css-tricks.com/
+
 ## Frameworks & Generators
 Make stuff from scratch!
 * http://getbootstrap.com/
